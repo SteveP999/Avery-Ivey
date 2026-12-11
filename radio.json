@@ -2,11 +2,11 @@
   "artist": "Avery Ivey",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "I Freeze",
+    "title": "Less Afraid",
     "artist": "Avery Ivey",
     "album": "Out of Focus",
-    "cover": "images/covers/avery-ivey-i-freeze-cover.png",
-    "audioSrc": "https://www.dropbox.com/scl/fi/xu1c19dro1nbr7jd4yb0f/avery-ivey-i-freeze-MP3-mastered.mp3?rlkey=2t36vpwoowvr86q6l3e48pbk0&raw=1",
+    "cover": "images/covers/avery-ivey-less-afraid-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/agq4c9u68uxssa1haniwu/Avery-Ivey-Less-Afraid-V2-Master.mp3?rlkey=c7r3gld4yt6b4w8if9ntcwgyu&st=nyfu4023&raw=1",
     "videos": []
   },
   "tracks": [
@@ -34,7 +34,7 @@
       "audioSrc": "https://www.dropbox.com/scl/fi/4cv8cbapu5lsqirgy4qen/Avery-Ivey-Wildflower-Mastered-MP3.mp3?rlkey=wskilk8augraewdddd7p9hhby&raw=1",
       "videos": [
         {
-          "youtube": "https://youtu.be/Q9NzKjGDa5E",
+          "youtube": "https://youtu.be/Q9NzKjGDa5E?si=UMwSCuBm75K4-duq",
           "title": "Official Video",
           "order": 1
         }
@@ -54,7 +54,13 @@
       "album": "A Soft Place to Fall...",
       "cover": "images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-always-the-almost-cover-country.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/wucmadfxsp7c4i46qp767/Avery-Ivey-Always-the-Almost-Country-Unreleased-MP3.mp3?rlkey=nwwa3bhbvhx2exwu5dzj0n9rd&raw=1",
-      "videos": []
+      "videos": [
+        {
+          "youtube": "https://youtu.be/SfPTAzXEs40?si=FC6uvIWWrMHQhwSx",
+          "title": "Official Video",
+          "order": 1
+        }
+      ]
     },
     {
       "title": "The Long Way Home",
@@ -70,7 +76,13 @@
       "album": "A Soft Place to Fall...",
       "cover": "images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-backroads-after-rain-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/inkygtk375ok8gflb4fsr/Backroads-After-Rain-Mastered-MP3.mp3?rlkey=2w7ub4g23co3z1a125ghx5pzh&raw=1",
-      "videos": []
+      "videos": [
+        {
+          "youtube": "https://youtu.be/sF9HRv7ELZw?si=tfgZVXhJCRjmIae4",
+          "title": "Official Video",
+          "order": 1
+        }
+      ]
     },
     {
       "title": "Text from God",
@@ -78,7 +90,13 @@
       "album": "A Soft Place to Fall...",
       "cover": "images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-text-from-god-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/rbq49kx031ncycvcr12hh/Avery-Ivey-Text-from-God-Master-v14.mp3?rlkey=je3m4idfyavkobyfqdr3jkfsp&raw=1",
-      "videos": []
+      "videos": [
+        {
+          "youtube": "https://youtu.be/bTMwaILyoIE?si=ZEOYIaQgEvif-mvM",
+          "title": "Official Video",
+          "order": 1
+        }
+      ]
     },
     {
       "title": "Lookin' Okay",
@@ -96,7 +114,7 @@
       "audioSrc": "https://www.dropbox.com/scl/fi/b160abr2kgvhn0ngswohf/Avery-Ivey-Two-Cups-Released-MP3.mp3?rlkey=tvq4lcxyf91sqac05jtsebm65&raw=1",
       "videos": [
         {
-          "youtube": "https://youtu.be/KH9xmVXmP8A",
+          "youtube": "https://youtu.be/KH9xmVXmP8A?si=NdKqXruZriir_irG",
           "title": "Official Video",
           "order": 1
         }
@@ -122,7 +140,7 @@
       "title": "Burn It Down",
       "artist": "Avery Ivey",
       "album": "Somewhere in the Middle",
-      "cover": "images/covers/avery-ivey-album-somewhere-in-the-middle/avery-ivey-burn-it-down-cover.png",
+      "cover": "images/covers/avery-ivey-burn-it-down-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/88z4a3jtfmx4c3f7rv5rr/Avery-Ivey-Burn-it-Down-Master-mp3-1.mp3?rlkey=ojbbd704yy2tvuk4cvd9lm3fp&raw=1",
       "videos": []
     },
