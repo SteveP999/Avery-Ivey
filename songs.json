@@ -336,13 +336,13 @@
     "albumOrder": 2,
     "albumCover": "images/covers/avery-ivey-out-of-focus-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/avery-ivey-less-afraid-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/agq4c9u68uxssa1haniwu/Avery-Ivey-Less-Afraid-V2-Master.mp3?rlkey=c7r3gld4yt6b4w8if9ntcwgyu&st=nyfu4023&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/agq4c9u68uxssa1haniwu/Avery-Ivey-Less-Afraid-V2-Master.mp3?rlkey=c7r3gld4yt6b4w8if9ntcwgyu&st=nyfu4023&raw=1",
     "videos": [],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
     "streaming": {
@@ -660,5 +660,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "avery-ivey-sweet-lies",
+    "num": "03",
+    "title": "Sweet Lies",
+    "artist": "Avery Ivey",
+    "album": "Out of Focus",
+    "trackNumber": 3,
+    "albumOrder": 3,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/avery-ivey-sweet-lies-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/cx8mgy1stktvhoyayyyby/Avery-Ivey-Sweet-Lies-Humanized-Master.mp3?rlkey=iahll8jtqi9lfae297b7dj6f7&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/cx8mgy1stktvhoyayyyby/Avery-Ivey-Sweet-Lies-Humanized-Master.mp3?rlkey=iahll8jtqi9lfae297b7dj6f7&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]
