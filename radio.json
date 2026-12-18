@@ -2,11 +2,11 @@
   "artist": "Avery Ivey",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "Less Afraid",
+    "title": "Me and the Moon",
     "artist": "Avery Ivey",
     "album": "Out of Focus",
-    "cover": "images/covers/avery-ivey-less-afraid-cover.png",
-    "audioSrc": "https://www.dropbox.com/scl/fi/agq4c9u68uxssa1haniwu/Avery-Ivey-Less-Afraid-V2-Master.mp3?rlkey=c7r3gld4yt6b4w8if9ntcwgyu&st=nyfu4023&raw=1",
+    "cover": "images/covers/avery-ivey-me-and-the-moon-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/lqqpuv4wcmm5thvvqyc0t/Avery-Ivey-Me-and-the-Moon-Midnight-Guitar-Humanized-Master.mp3?rlkey=i2bl3vuvmi5cogldtx45avbm7&st=4srfix97&raw=1",
     "videos": []
   },
   "tracks": [
@@ -137,22 +137,6 @@
       "videos": []
     },
     {
-      "title": "Burn It Down",
-      "artist": "Avery Ivey",
-      "album": "Somewhere in the Middle",
-      "cover": "images/covers/avery-ivey-burn-it-down-cover.png",
-      "audioSrc": "https://www.dropbox.com/scl/fi/88z4a3jtfmx4c3f7rv5rr/Avery-Ivey-Burn-it-Down-Master-mp3-1.mp3?rlkey=ojbbd704yy2tvuk4cvd9lm3fp&raw=1",
-      "videos": []
-    },
-    {
-      "title": "Somewhere in the Middle",
-      "artist": "Avery Ivey",
-      "album": "Somewhere in the Middle",
-      "cover": "images/covers/avery-ivey-album-wildflower-soundtrack/avery-ivey-wildflower-soundtrack-somewhere-in-the-middle-cover.png",
-      "audioSrc": "https://www.dropbox.com/scl/fi/4o4bad3jn16xbga2q3gxi/Somewhere-in-the-Middle-Mastered-MP3.mp3?rlkey=2jj4fqzl3zjzdsof51n9g7ron&raw=1",
-      "videos": []
-    },
-    {
       "title": "Tonight It Belongs to Me",
       "artist": "Avery Ivey",
       "album": "Wildflower Soundtrack",
@@ -206,6 +190,22 @@
       "album": "Wildflower Soundtrack",
       "cover": "images/covers/avery-ivey-album-wildflower-soundtrack/avery-ivey-wildflower-soundtrack-wildflower-acoustic-Cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/zbwykbmgjzx1ickgj7o2w/Wildflower-Acoustic-Mastered-MP3.mp3?rlkey=mwmukd8atrltjf08c7g7qaee9&raw=1",
+      "videos": []
+    },
+    {
+      "title": "Burn It Down",
+      "artist": "Avery Ivey",
+      "album": "Somewhere in the Middle",
+      "cover": "images/covers/avery-ivey-burn-it-down-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/88z4a3jtfmx4c3f7rv5rr/Avery-Ivey-Burn-it-Down-Master-mp3-1.mp3?rlkey=ojbbd704yy2tvuk4cvd9lm3fp&raw=1",
+      "videos": []
+    },
+    {
+      "title": "Somewhere in the Middle",
+      "artist": "Avery Ivey",
+      "album": "Somewhere in the Middle",
+      "cover": "images/covers/avery-ivey-album-wildflower-soundtrack/avery-ivey-wildflower-soundtrack-somewhere-in-the-middle-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/4o4bad3jn16xbga2q3gxi/Somewhere-in-the-Middle-Mastered-MP3.mp3?rlkey=2jj4fqzl3zjzdsof51n9g7ron&raw=1",
       "videos": []
     }
   ]
