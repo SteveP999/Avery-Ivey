@@ -105,12 +105,22 @@
     "cover": "images/covers/avery-ivey-running-late-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/bq5bwz5f1zrkgl3yxmnwh/Avery-Ivey-Running-Late-Wildcard-Humanized-Master.mp3?rlkey=lc75f39on40uqr4q2mbgm2fwj&st=06ns2e8i&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/bq5bwz5f1zrkgl3yxmnwh/Avery-Ivey-Running-Late-Wildcard-Humanized-Master.mp3?rlkey=lc75f39on40uqr4q2mbgm2fwj&st=06ns2e8i&raw=1",
-    "videos": [],
+    "videos": [
+      {
+        "youtube": "https://youtu.be/X8GuzmlvpFo",
+        "title": "Official Video",
+        "order": 1
+      }
+    ],
     "includeOnRadio": false,
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "avery-ivey-me-and-the-moon",
