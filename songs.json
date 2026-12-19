@@ -777,13 +777,13 @@
     "albumOrder": 6,
     "albumCover": "images/covers/avery-ivey-out-of-focus-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/avery-ivey-one-night-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/uync6b2fhvuefye91siw2/Avery-Ivey-One-Night-Signature-Humanized-Master.mp3?rlkey=kckwo4z9csu3svqz5hi45k3c8&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/uync6b2fhvuefye91siw2/Avery-Ivey-One-Night-Signature-Humanized-Master.mp3?rlkey=kckwo4z9csu3svqz5hi45k3c8&raw=1",
     "videos": [],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
     "streaming": {}
@@ -837,5 +837,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "avery-ivey-both-ways",
+    "num": "07",
+    "title": "Both Ways",
+    "artist": "Avery Ivey",
+    "album": "Out of Focus",
+    "trackNumber": 7,
+    "albumOrder": 7,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/avery-ivey-both-ways-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/uejnel06suqa44aglxdgl/Avery-Ivey-Both-Ways-Signature-Humanized-Master.mp3?rlkey=6tt8fiwcny0p8hcxwvup0r5ex&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/uejnel06suqa44aglxdgl/Avery-Ivey-Both-Ways-Signature-Humanized-Master.mp3?rlkey=6tt8fiwcny0p8hcxwvup0r5ex&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]
