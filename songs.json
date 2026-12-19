@@ -68,7 +68,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "avery-ivey-nobody-asked",
@@ -799,6 +803,52 @@
     "streaming": {}
   },
   {
+    "id": "avery-ivey-both-ways",
+    "num": "32",
+    "title": "Both Ways",
+    "artist": "Avery Ivey",
+    "album": "Out of Focus",
+    "trackNumber": 7,
+    "albumOrder": 7,
+    "albumCover": "images/covers/avery-ivey-out-of-focus-ALBUM-cover.png",
+    "type": "single",
+    "isLatest": false,
+    "cover": "images/covers/avery-ivey-both-ways-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/uejnel06suqa44aglxdgl/Avery-Ivey-Both-Ways-Signature-Humanized-Master.mp3?rlkey=6tt8fiwcny0p8hcxwvup0r5ex&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/uejnel06suqa44aglxdgl/Avery-Ivey-Both-Ways-Signature-Humanized-Master.mp3?rlkey=6tt8fiwcny0p8hcxwvup0r5ex&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": false,
+    "explicit": false,
+    "tags": [],
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
+  },
+  {
+    "id": "avery-ivey-no-comment",
+    "num": "33",
+    "title": "No Comment",
+    "artist": "Avery Ivey",
+    "album": "Out of Focus",
+    "trackNumber": 8,
+    "albumOrder": 8,
+    "albumCover": "images/covers/avery-ivey-out-of-focus-ALBUM-cover.png",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/avery-ivey-no-comment-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/eg4q76zj9u3of367owjr9/Avery-Ivey-No-Comment-Signature-Humanized-Master.mp3?rlkey=gpgz6eev96y7mqtw3n2f8w86s&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/eg4q76zj9u3of367owjr9/Avery-Ivey-No-Comment-Signature-Humanized-Master.mp3?rlkey=gpgz6eev96y7mqtw3n2f8w86s&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
+  },
+  {
     "id": "the_long_way_down_wf",
     "num": "09",
     "title": "The Long Way Down",
@@ -847,47 +897,5 @@
       "apple": "",
       "youtubeMusic": ""
     }
-  },
-  {
-    "id": "avery-ivey-both-ways",
-    "num": "07",
-    "title": "Both Ways",
-    "artist": "Avery Ivey",
-    "album": "Out of Focus",
-    "trackNumber": 7,
-    "albumOrder": 7,
-    "albumCover": "",
-    "type": "single",
-    "isLatest": false,
-    "cover": "images/covers/avery-ivey-both-ways-cover.png",
-    "audio": "https://www.dropbox.com/scl/fi/uejnel06suqa44aglxdgl/Avery-Ivey-Both-Ways-Signature-Humanized-Master.mp3?rlkey=6tt8fiwcny0p8hcxwvup0r5ex&raw=1",
-    "audioSrc": "https://www.dropbox.com/scl/fi/uejnel06suqa44aglxdgl/Avery-Ivey-Both-Ways-Signature-Humanized-Master.mp3?rlkey=6tt8fiwcny0p8hcxwvup0r5ex&raw=1",
-    "videos": [],
-    "includeOnRadio": false,
-    "includeOnHomepage": false,
-    "explicit": false,
-    "tags": [],
-    "streaming": {}
-  },
-  {
-    "id": "avery-ivey-no-comment",
-    "num": "08",
-    "title": "No Comment",
-    "artist": "Avery Ivey",
-    "album": "Out of Focus",
-    "trackNumber": 8,
-    "albumOrder": 8,
-    "albumCover": "",
-    "type": "single",
-    "isLatest": true,
-    "cover": "images/covers/avery-ivey-no-comment-cover.png",
-    "audio": "https://www.dropbox.com/scl/fi/eg4q76zj9u3of367owjr9/Avery-Ivey-No-Comment-Signature-Humanized-Master.mp3?rlkey=gpgz6eev96y7mqtw3n2f8w86s&raw=1",
-    "audioSrc": "https://www.dropbox.com/scl/fi/eg4q76zj9u3of367owjr9/Avery-Ivey-No-Comment-Signature-Humanized-Master.mp3?rlkey=gpgz6eev96y7mqtw3n2f8w86s&raw=1",
-    "videos": [],
-    "includeOnRadio": false,
-    "includeOnHomepage": true,
-    "explicit": false,
-    "tags": [],
-    "streaming": {}
   }
 ]
