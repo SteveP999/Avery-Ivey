@@ -1651,7 +1651,7 @@ function htrSlugify(text) {
 // opens the full-screen visualizer; from the player bar it picks up the same song at the same spot
 window.openVisualizer = function(o) {
   o = o || {};
-  var u = 'https://hellotexasrecords.com/visualizer/?artist=' + encodeURIComponent(DATA.artist.id);
+  var u = 'https://hellotexasrecords.com/radio/?artist=' + encodeURIComponent(DATA.artist.id);
   if (o.album) u += '&album=' + encodeURIComponent(htrSlugify(o.album));
   else if (SONGS[currentIndex]) u += '&song=' + encodeURIComponent(SONGS[currentIndex].id) + '&t=' + Math.floor(audio.currentTime || 0);
   if (!audio.paused) togglePlay();
